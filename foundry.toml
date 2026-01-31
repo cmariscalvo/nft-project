@@ -1,0 +1,11 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+# Map the OpenZeppelin import prefix used in your contracts to the
+# location inside lib/openzeppelin-contracts. This makes imports like
+# import "@openzeppelin/contracts/token/ERC721/ERC721.sol" resolve.
+remappings = ["@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/"]
